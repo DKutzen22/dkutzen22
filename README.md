@@ -8,7 +8,7 @@
 
 I build reproducible workflows and research software for bacteriophage bioinformatics, alongside open-source developer tooling and self-hosted infrastructure. Full portfolio, essays, and CV at [kutzen.org](https://kutzen.org).
 
-**Now:** Molecular Biology @ BYU · Research Assistant, [Grose Phage Lab](https://kutzen.org) · IT Service Desk Supervisor, BYU Life Sciences
+**Now:** Molecular Biology @ BYU · Research Assistant, [Grose Phage Lab](https://mmbio.byu.edu/grose-lab/bacteriophage-research) · IT Service Desk Supervisor, BYU Life Sciences
 
 | Project | Focus |
 | :--- | :--- |
