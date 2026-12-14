@@ -15,7 +15,7 @@ I build reproducible workflows and research software for bacteriophage bioinform
 | [`phantom`](https://github.com/DKutzen22/phantom) | Snakemake bacteriophage annotation and safety screening pipeline |
 | [`pharos`](https://github.com/DKutzen22/pharos) | R Shiny and SQLite comparative phage genomics hub |
 | [`synapse`](https://github.com/DKutzen22/synapse) | Multi-agent memory, orchestration, and governance framework |
-| [`homelab`](https://www.kutzen.org/blog/2026-10_why_homelab/) | Self-hosted Raspberry Pi, Proxmox, and Tailscale stack |
+| [`homelab`](https://www.kutzen.org/blog/2026-10_why_homelab/) | Self-hosted Proxmox, Podman, and Tailscale stack |
 | [`kutzen.org`](https://github.com/DKutzen22/kutzen.org) | Personal portal, CV, and reading/concert indices |
 | [`docs.kutzen.org`](https://github.com/DKutzen22/docs.kutzen.org) | Unified documentation hub for active research tooling |
 | [`papertrail`](https://github.com/DKutzen22/papertrail) | Quarto and Typst CV-as-code publishing template |
